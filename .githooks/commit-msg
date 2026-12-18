@@ -1,0 +1,8 @@
+#!/bin/sh
+# Reject commits without a descriptive message (subject must be >= 10 non-space characters).
+subject=$(grep -v '^#' "$1" | sed -n '1p')
+chars=$(printf '%s' "$subject" | tr -d '[:space:]' | wc -c | tr -d ' ')
+if [ "$chars" -lt 10 ]; then
+  echo "Commit rejected: write a descriptive commit message (subject needs >= 10 characters)." >&2
+  exit 1
+fi
