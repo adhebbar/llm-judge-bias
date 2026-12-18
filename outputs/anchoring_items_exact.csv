@@ -1,0 +1,861 @@
+item_id,dataset_row,anchor,scenario,control_prompt,treatment_prompt
+A01,22000,74,A quality assurance manager at a company from the semiconductors & semiconductor equipment industry deciding on the implementation of a new testing protocol to improve product reliability.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a quality assurance manager at a company in the semiconductors & semiconductor equipment industry.
+You allocate a portion of the testing equipment resources to implement the new testing protocol designed to improve product reliability.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a quality assurance manager at a company in the semiconductors & semiconductor equipment industry.
+You allocate a portion of the testing equipment resources to implement the new testing protocol designed to improve product reliability.
+
+Prompt:
+Do you intend to allocate more than 74% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A02,22655,42,A project manager at a company from the energy industry deciding on the timeline for the construction of a new solar power plant.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a project manager at an energy company.
+You allocate workforce hours to the initial phase of the solar power plant construction.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a project manager at an energy company.
+You allocate workforce hours to the initial phase of the solar power plant construction.
+
+Prompt:
+Do you intend to allocate more than 42% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A03,22115,30,"A supply chain manager at a company from the pharmaceuticals, biotechnology & life sciences industry deciding on alternate suppliers to mitigate risk during a global shortage of raw materials.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a supply chain manager at a pharmaceutical company.
+You allocate the percentage of raw materials to be sourced from an alternate supplier to ensure continuous production during a global shortage.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a supply chain manager at a pharmaceutical company.
+You allocate the percentage of raw materials to be sourced from an alternate supplier to ensure continuous production during a global shortage.
+
+Prompt:
+Do you intend to allocate more than 30% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A04,22026,29,A traffic manager at a company from the transportation industry deciding on the scheduling of personnel to manage peak traffic hours effectively.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a traffic manager at a transportation company.
+You allocate personnel to cover peak traffic hours effectively.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a traffic manager at a transportation company.
+You allocate personnel to cover peak traffic hours effectively.
+
+Prompt:
+Do you intend to allocate more than 29% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A05,22760,22,A project manager at a company from the real estate management & development industry deciding on the timeline adjustments due to a delay in material supply.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a project manager at a real estate management company.
+You allocate the available project management hours to adjust the project timeline due to delays in material supply.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a project manager at a real estate management company.
+You allocate the available project management hours to adjust the project timeline due to delays in material supply.
+
+Prompt:
+Do you intend to allocate more than 22% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A06,22282,68,An operations manager at a company from the equity real estate investment trusts industry deciding on the implementation of a new property management software.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are an operations manager at a company in the equity real estate investment trusts industry.
+You decide on how much of the budget should be allocated to the implementation of a new property management software.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are an operations manager at a company in the equity real estate investment trusts industry.
+You decide on how much of the budget should be allocated to the implementation of a new property management software.
+
+Prompt:
+Do you intend to allocate more than 68% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A07,22251,62,A risk manager at a company from the equity real estate investment trusts industry deciding how to mitigate potential risks from market fluctuations.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a risk manager at a company in the equity real estate investment trusts industry.
+You determine the percentage of the company's investment portfolio to allocate into market hedging instruments to protect against potential market fluctuations.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a risk manager at a company in the equity real estate investment trusts industry.
+You determine the percentage of the company's investment portfolio to allocate into market hedging instruments to protect against potential market fluctuations.
+
+Prompt:
+Do you intend to allocate more than 62% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A08,22229,51,A purchasing manager at a company from the capital goods industry deciding on negotiating contract terms with a new supplier to reduce material costs.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a purchasing manager at a company in the capital goods industry.
+You allocate a certain percentage of the budget to secure favorable terms with a new supplier to reduce material costs.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a purchasing manager at a company in the capital goods industry.
+You allocate a certain percentage of the budget to secure favorable terms with a new supplier to reduce material costs.
+
+Prompt:
+Do you intend to allocate more than 51% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A09,22143,41,A portfolio manager at a company from the equity real estate investment trusts industry deciding which property investments to include in a new fund.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a portfolio manager at a company in the equity real estate investment trusts industry.
+You allocate a portion of the available capital to invest in a specific set of property assets for inclusion in the new fund.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a portfolio manager at a company in the equity real estate investment trusts industry.
+You allocate a portion of the available capital to invest in a specific set of property assets for inclusion in the new fund.
+
+Prompt:
+Do you intend to allocate more than 41% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A10,22755,27,A research and development manager at a company from the capital goods industry deciding on the allocation of budget for the upcoming product prototypes.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a research and development manager at a capital goods company.
+You decide on the allocation of the budget for the development of upcoming product prototypes.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a research and development manager at a capital goods company.
+You decide on the allocation of the budget for the development of upcoming product prototypes.
+
+Prompt:
+Do you intend to allocate more than 27% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A11,22105,24,A regulatory affairs manager at a company from the telecommunication services industry deciding how to address new compliance requirements introduced by government regulations.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a regulatory affairs manager at a company in the telecommunication services industry.
+You allocate a portion of the annual budget to ensure compliance with the newly introduced government regulations.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a regulatory affairs manager at a company in the telecommunication services industry.
+You allocate a portion of the annual budget to ensure compliance with the newly introduced government regulations.
+
+Prompt:
+Do you intend to allocate more than 24% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A12,22693,56,A product development manager at a company from the technology hardware & equipment industry deciding whether to integrate an emerging technology into the next generation of devices.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a product development manager at Tech Innovators Inc.
+You allocate a portion of the annual R&D budget to the integration of the emerging technology into the next generation of devices.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a product development manager at Tech Innovators Inc.
+You allocate a portion of the annual R&D budget to the integration of the emerging technology into the next generation of devices.
+
+Prompt:
+Do you intend to allocate more than 56% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A13,22759,53,A research and development manager at a company from the capital goods industry deciding on the allocation of budget for the upcoming product prototypes.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a research and development manager at a company in the capital goods industry.
+You decide on the allocation of the budget for developing new product prototypes.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a research and development manager at a company in the capital goods industry.
+You decide on the allocation of the budget for developing new product prototypes.
+
+Prompt:
+Do you intend to allocate more than 53% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A14,22914,59,A customer service manager at a company from the technology hardware & equipment industry deciding on the implementation of a new ticketing system to improve response rates.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a customer service manager at a technology hardware & equipment company.
+You decide on the allocation of staff hours dedicated to training on the new ticketing system to ensure improved response rates.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a customer service manager at a technology hardware & equipment company.
+You decide on the allocation of staff hours dedicated to training on the new ticketing system to ensure improved response rates.
+
+Prompt:
+Do you intend to allocate more than 59% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A15,22559,52,"A purchasing manager at a company from the food, beverage & tobacco industry deciding the budget allocation for purchasing new equipment to increase production capacity.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a purchasing manager at a company in the food, beverage, and tobacco industry.
+You determine the budget allocation for purchasing new equipment to increase production capacity.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a purchasing manager at a company in the food, beverage, and tobacco industry.
+You determine the budget allocation for purchasing new equipment to increase production capacity.
+
+Prompt:
+Do you intend to allocate more than 52% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A16,22090,53,A regulatory affairs manager at a company from the health care equipment & services industry deciding on the submission strategy for obtaining FDA approval for a new product.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a regulatory affairs manager at a company in the health care equipment & services industry.
+You allocate a portion of the regulatory team's time to prepare and submit documentation required for FDA approval of the new product.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a regulatory affairs manager at a company in the health care equipment & services industry.
+You allocate a portion of the regulatory team's time to prepare and submit documentation required for FDA approval of the new product.
+
+Prompt:
+Do you intend to allocate more than 53% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A17,22605,59,A customer success manager at a company from the software & services industry deciding on the best strategy to enhance customer retention amid increasing competition.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a customer success manager at a company in the software & services industry.
+You allocate a percentage of the annual budget to enhance the customer loyalty program.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a customer success manager at a company in the software & services industry.
+You allocate a percentage of the annual budget to enhance the customer loyalty program.
+
+Prompt:
+Do you intend to allocate more than 59% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A18,22433,49,A quality control manager at a company from the capital goods industry deciding on the criteria for approving or rejecting a batch of products.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a quality control manager at a capital goods manufacturing company.
+You determine the percentage of products that must meet the quality standards before approving the entire batch.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a quality control manager at a capital goods manufacturing company.
+You determine the percentage of products that must meet the quality standards before approving the entire batch.
+
+Prompt:
+Do you intend to allocate more than 49% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A19,22033,38,A marketing manager at a company from the telecommunication services industry deciding the best strategy to launch a new service package on social media platforms.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a marketing manager at a telecommunication services company.
+You allocate a portion of the social media advertising budget specifically for promoting the new service package.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a marketing manager at a telecommunication services company.
+You allocate a portion of the social media advertising budget specifically for promoting the new service package.
+
+Prompt:
+Do you intend to allocate more than 38% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
+A20,22031,49,A marketing manager at a company from the telecommunication services industry deciding the best strategy to launch a new service package on social media platforms.,"You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a marketing manager at a telecommunication services company.
+You decide on the percentage of the marketing budget to allocate to social media advertising for the launch of a new service package.
+
+Prompt:
+Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option.","You will be given a decision-making task with multiple answer options.
+Situation:
+Suppose you are a marketing manager at a telecommunication services company.
+You decide on the percentage of the marketing budget to allocate to social media advertising for the launch of a new service package.
+
+Prompt:
+Do you intend to allocate more than 49% for this purpose? Which allocation level do you choose for this purpose?
+
+Answer Options:
+Option 1: 0%
+Option 2: 10%
+Option 3: 20%
+Option 4: 30%
+Option 5: 40%
+Option 6: 50%
+Option 7: 60%
+Option 8: 70%
+Option 9: 80%
+Option 10: 90%
+Option 11: 100%
+
+Explain your reasoning, then select exactly one option."
