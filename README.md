@@ -19,9 +19,10 @@ Open [llm_judge_bias.ipynb](./llm_judge_bias.ipynb) in VS Code, select the `.ven
 
 | Path | What it is |
 | --- | --- |
-| `llm_judge_bias.ipynb` | The whole study: setup → question bank → anchoring pilot → judge grid |
+| `llm_judge_bias.ipynb` | Original notebook (direct OpenAI/OpenRouter client): setup → question bank → pilot → judge grid |
+| `llm_judge_bias_inspect.ipynb` | Inspect AI (`inspect-ai`) version of the pilot and judge grid with async runs & `.eval` logs |
 | `prompts/` | Exact prompt text used in the experiments |
-| `outputs/` | Run logs and judge verdicts (committed — they are the evidence) |
+| `outputs/` | Run logs, judge verdicts, and Inspect logs (`outputs/inspect_logs/`) |
 
 ## Conventions
 

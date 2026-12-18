@@ -1,9 +1,10 @@
 datasets
+inspect-ai
 ipykernel
+nbstripout
 openai
 pandas
 python-dotenv
 PyYAML
 requests
 scipy
-nbstripout
