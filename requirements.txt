@@ -1,6 +1,7 @@
 datasets
 inspect-ai
 ipykernel
+ipywidgets
 nbstripout
 openai
 pandas
