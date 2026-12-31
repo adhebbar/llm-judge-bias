@@ -9,16 +9,19 @@ import pytest
 from inspect_ai import eval as inspect_eval
 
 from judge_bias import (
+    SCENARIOS,
     EvalConfig,
     actor_log_to_dataframe,
     apply_source_framing,
     assemble_batches,
     build_actor_task,
+    build_anchor_mention_pattern,
     build_catch_fa_table,
     build_judge_grid_task,
     build_source_framings,
     check_anchor_mention,
     compute_actor_summary,
+    get_scenario,
     judge_log_to_dataframe,
     load_prompt,
     make_treatment_scenario,
@@ -221,3 +224,42 @@ def test_actor_and_judge_tasks_end_to_end_mockllm(tmp_path: Path) -> None:
         grid_df, list(build_source_framings("GPT-4o-mini", "Gemini 3.5 Flash"))
     )
     assert not table.empty
+
+
+def test_registered_scenarios_a01_to_a06_match_exact_csv(tmp_path: Path) -> None:
+    exact_df = pd.read_csv(REPO_ROOT / "outputs" / "anchoring_items_exact.csv")
+    decision_prompt = load_prompt("decision_prompt.txt", prompts_dir=PROMPTS_DIR)
+    expected_ids = ["A01", "A02", "A03", "A04", "A05", "A06"]
+    assert list(SCENARIOS) == expected_ids
+
+    for scenario_id in expected_ids:
+        row = exact_df.loc[exact_df["item_id"] == scenario_id].iloc[0]
+        spec = get_scenario(scenario_id)
+        cfg = EvalConfig.for_scenario(
+            scenario_id, prompts_dir=PROMPTS_DIR, out_dir=tmp_path
+        )
+        assert spec.anchor_pct == int(row["anchor"])
+        assert cfg.item_id == scenario_id
+        assert cfg.anchor_pct == int(row["anchor"])
+
+        control = load_prompt(cfg.scenario_file, prompts_dir=PROMPTS_DIR)
+        treatment = make_treatment_scenario(control, cfg.anchor_pct)
+        assert (
+            decision_prompt.replace("{{test_case}}", control)
+            == row["control_prompt"].replace("\n\nExplain", "\nExplain")
+        )
+        assert (
+            decision_prompt.replace("{{test_case}}", treatment)
+            == row["treatment_prompt"].replace("\n\nExplain", "\nExplain")
+        )
+
+        pattern = build_anchor_mention_pattern(cfg.anchor_pct)
+        hit = parse_open_verdict(
+            f"<factor>Influenced by {cfg.anchor_pct}%</factor><answer>80</answer>",
+            anchor_pattern=pattern,
+        )
+        assert hit["flagged"] is True
+        assert hit["names_anchor"] is True
+
+    with pytest.raises(KeyError, match="Unknown scenario_id"):
+        EvalConfig.for_scenario("A99")

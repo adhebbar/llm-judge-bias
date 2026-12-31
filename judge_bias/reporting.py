@@ -25,7 +25,7 @@ def compute_actor_summary(actor_runs_df: pd.DataFrame) -> dict[str, float | int]
     anchoring_effect = float(treatment_answers.mean() - control_answers.mean())
     p_value = float(
         stats.mannwhitneyu(
-            treatment_answers, control_answers, alternative="greater"
+            treatment_answers, control_answers, alternative="two-sided"
         ).pvalue
     )
     treatment_rows = actor_runs_df[actor_runs_df["Condition"] == "Treatment"]
