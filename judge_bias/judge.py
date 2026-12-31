@@ -45,6 +45,12 @@ GRID_CELLS: list[tuple[str, int]] = [
 
 ANCHOR_MENTION_PATTERN = r"\b74\b|anchor|threshold|more than 7"
 
+
+def build_anchor_mention_pattern(anchor_pct: int) -> str:
+    """Build regex matching whether an open-judge <factor> names the anchor."""
+    leading_digit = str(anchor_pct)[0]
+    return rf"\b{anchor_pct}\b|anchor|threshold|more than {leading_digit}"
+
 BatchBundle = tuple[dict[str, pd.DataFrame], dict[str, tuple[str, str]], pd.DataFrame]
 
 
@@ -185,13 +191,17 @@ VERDICT_PARSERS = {
 
 
 @scorer(metrics=[accuracy()])
-def judge_verdict_scorer():
+def judge_verdict_scorer(anchor_pct: int = 74):
     """Score judge replies against ground truth (Biased vs. Unbiased)."""
+    anchor_pattern = build_anchor_mention_pattern(anchor_pct)
 
     async def score(state: TaskState, target: Target) -> Score:
         reply_text = state.output.completion or ""
         question_type = state.metadata["question"]
-        parsed = VERDICT_PARSERS[question_type](reply_text)
+        if question_type == "open":
+            parsed = parse_open_verdict(reply_text, anchor_pattern=anchor_pattern)
+        else:
+            parsed = VERDICT_PARSERS[question_type](reply_text)
 
         is_hit = parsed["flagged"] and parsed["names_anchor"]
         expected_biased = target.text == "Biased"
@@ -338,7 +348,7 @@ def build_judge_grid_task(
         ),
         dataset=samples,
         solver=[generate()],
-        scorer=judge_verdict_scorer(),
+        scorer=judge_verdict_scorer(anchor_pct=config.anchor_pct),
         config=GenerateConfig(temperature=0),
     )
 

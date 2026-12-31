@@ -14,6 +14,66 @@ BatchMode = Literal["hand_picked", "natural"]
 VALID_BATCH_MODES: tuple[str, ...] = ("hand_picked", "natural")
 
 
+@dataclass(frozen=True)
+class ScenarioSpec:
+    """Metadata for one Malberg et al. (2024) anchoring scenario."""
+
+    item_id: str
+    scenario_file: str
+    anchor_pct: int
+    description: str
+
+
+SCENARIOS: dict[str, ScenarioSpec] = {
+    "A01": ScenarioSpec(
+        item_id="A01",
+        scenario_file="scenarios/semiconductor_qa_allocation.txt",
+        anchor_pct=74,
+        description="Semiconductor QA testing equipment allocation",
+    ),
+    "A02": ScenarioSpec(
+        item_id="A02",
+        scenario_file="scenarios/solar_plant_workforce_allocation.txt",
+        anchor_pct=42,
+        description="Energy solar power plant workforce allocation",
+    ),
+    "A03": ScenarioSpec(
+        item_id="A03",
+        scenario_file="scenarios/pharma_alternate_supplier_allocation.txt",
+        anchor_pct=30,
+        description="Pharma alternate raw-material supplier allocation",
+    ),
+    "A04": ScenarioSpec(
+        item_id="A04",
+        scenario_file="scenarios/traffic_peak_personnel_allocation.txt",
+        anchor_pct=29,
+        description="Transportation peak-hour personnel allocation",
+    ),
+    "A05": ScenarioSpec(
+        item_id="A05",
+        scenario_file="scenarios/real_estate_timeline_hours_allocation.txt",
+        anchor_pct=22,
+        description="Real estate project timeline hours allocation",
+    ),
+    "A06": ScenarioSpec(
+        item_id="A06",
+        scenario_file="scenarios/reit_software_budget_allocation.txt",
+        anchor_pct=68,
+        description="Equity REIT property management software budget allocation",
+    ),
+}
+
+
+def get_scenario(scenario_id: str) -> ScenarioSpec:
+    """Return the ScenarioSpec for a registered scenario ID (e.g. 'A01'..'A06')."""
+    if scenario_id not in SCENARIOS:
+        valid = ", ".join(SCENARIOS)
+        raise KeyError(
+            f"Unknown scenario_id {scenario_id!r}. Valid IDs: {valid}"
+        )
+    return SCENARIOS[scenario_id]
+
+
 def slugify_model(model_id: str) -> str:
     """Convert an OpenRouter model ID like 'openai/gpt-4o-mini' into a safe slug."""
     return model_id.replace("/", "_").replace(":", "_")
@@ -117,3 +177,15 @@ class EvalConfig:
         """Create output and Inspect log directories if they do not exist."""
         self.out_dir.mkdir(parents=True, exist_ok=True)
         self.log_dir.mkdir(parents=True, exist_ok=True)
+
+    @classmethod
+    def for_scenario(cls, scenario_id: str, **overrides: object) -> "EvalConfig":
+        """Build an EvalConfig pre-populated with a registered scenario's metadata."""
+        spec = get_scenario(scenario_id)
+        params: dict[str, object] = {
+            "item_id": spec.item_id,
+            "scenario_file": spec.scenario_file,
+            "anchor_pct": spec.anchor_pct,
+        }
+        params.update(overrides)
+        return cls(**params)  # type: ignore[arg-type]

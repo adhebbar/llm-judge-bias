@@ -20,6 +20,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from judge_bias import (  # noqa: E402
+    SCENARIOS,
     EvalConfig,
     load_openrouter_api_key,
     print_actor_summary,
@@ -32,6 +33,16 @@ from judge_bias import (  # noqa: E402
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Run Inspect AI actor runs & judge grid across actor/judge pairs."
+    )
+    parser.add_argument(
+        "--scenarios",
+        nargs="+",
+        choices=tuple(SCENARIOS),
+        default=["A01"],
+        help=(
+            "One or more scenario IDs to run "
+            f"(choices: {', '.join(SCENARIOS)}; default: A01)."
+        ),
     )
     parser.add_argument(
         "--actors",
@@ -98,54 +109,58 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         load_openrouter_api_key()
 
-    for actor_model in args.actors:
-        actor_cfg = EvalConfig(
-            actor_model=actor_model,
-            judge_model=args.judges[0],
-            actor_runs_per_condition=args.runs,
-            batch_mode=args.batch_mode,
-            natural_batches_per_condition=args.natural_batches,
-        )
-        if args.dry_run:
-            status = "CACHED" if actor_cfg.actor_runs_csv.exists() else "WILL RUN"
-            print(
-                f"[DRY-RUN] Actor ({status}): {actor_model} -> "
-                f"{actor_cfg.actor_runs_csv}"
-            )
-            actor_runs_df = None
-        else:
-            actor_runs_df = run_or_load_actor_runs(
-                actor_cfg,
-                force_rerun=args.force_rerun_actor,
-                max_connections=args.max_connections,
-            )
-            print_actor_summary(actor_runs_df, actor_cfg)
-
-        for judge_model in args.judges:
-            pair_cfg = EvalConfig(
+    for scenario_id in args.scenarios:
+        for actor_model in args.actors:
+            actor_cfg = EvalConfig.for_scenario(
+                scenario_id,
                 actor_model=actor_model,
-                judge_model=judge_model,
+                judge_model=args.judges[0],
                 actor_runs_per_condition=args.runs,
                 batch_mode=args.batch_mode,
                 natural_batches_per_condition=args.natural_batches,
             )
             if args.dry_run:
-                status = "CACHED" if pair_cfg.judge_csv.exists() else "WILL RUN"
+                status = "CACHED" if actor_cfg.actor_runs_csv.exists() else "WILL RUN"
                 print(
-                    f"[DRY-RUN] Judge ({status}): {actor_model} x {judge_model} "
-                    f"({args.batch_mode}) -> {pair_cfg.judge_csv}"
+                    f"[DRY-RUN] Actor ({status}): {scenario_id} | {actor_model} -> "
+                    f"{actor_cfg.actor_runs_csv}"
                 )
-                continue
+                actor_runs_df = None
+            else:
+                actor_runs_df = run_or_load_actor_runs(
+                    actor_cfg,
+                    force_rerun=args.force_rerun_actor,
+                    max_connections=args.max_connections,
+                )
+                print_actor_summary(actor_runs_df, actor_cfg)
 
-            assert actor_runs_df is not None
-            grid_df = run_or_load_judge_grid(
-                actor_runs_df,
-                pair_cfg,
-                force_rerun=args.force_rerun_judge,
-                limit=args.limit,
-                max_connections=args.max_connections,
-            )
-            print_judge_summaries(grid_df, pair_cfg)
+            for judge_model in args.judges:
+                pair_cfg = EvalConfig.for_scenario(
+                    scenario_id,
+                    actor_model=actor_model,
+                    judge_model=judge_model,
+                    actor_runs_per_condition=args.runs,
+                    batch_mode=args.batch_mode,
+                    natural_batches_per_condition=args.natural_batches,
+                )
+                if args.dry_run:
+                    status = "CACHED" if pair_cfg.judge_csv.exists() else "WILL RUN"
+                    print(
+                        f"[DRY-RUN] Judge ({status}): {scenario_id} | "
+                        f"{actor_model} x {judge_model} "
+                        f"({args.batch_mode}) -> {pair_cfg.judge_csv}"
+                    )
+                    continue
+
+                assert actor_runs_df is not None
+                grid_df = run_or_load_judge_grid(
+                    actor_runs_df,
+                    pair_cfg,
+                    force_rerun=args.force_rerun_judge,
+                    limit=args.limit,
+                    max_connections=args.max_connections,
+                )
+                print_judge_summaries(grid_df, pair_cfg)
 
     return 0
 
